@@ -564,7 +564,8 @@ margin-bottom: 24px;
 
 /**/
 
-values {
+.values {
+    border-bottom: 1px solid var(--line);
     padding-top: 20px;
 }
 
