@@ -10,6 +10,9 @@
 
     --font-heading: "Playfair Display", Georgia, serif;
     --font-body: "DM Sans", sans-serif;
+
+    --container: 1440px;
+    --page-padding: clamp(20px, 4.5vw, 72px);
 }
 
 *, *::before, *::after {
